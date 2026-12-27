@@ -6,9 +6,9 @@
     "sha256": "d71e3940bc67c1ef0d044f774bb932dca652f311b73a785a759d819f8e57148f"
   },
   "app": {
-    "versionCode": 1,
-    "versionName": "1.0.0",
-    "url": "https://github.com/Mescalinist/OTAsalt/releases/download/v1.0.0/SeeSalt-1.0.0.apk",
-    "sha256": "a0c6d0c659fc083835c8f85762b08ae40e7cf813b4e39b7a7149aaf256cd0aad"
+    "versionCode": 2,
+    "versionName": "1.0.1",
+    "url": "https://github.com/Mescalinist/OTAsalt/releases/download/v1.0.1/SeeSalt-1.0.1.apk",
+    "sha256": "85fac5fbc149dd32c98ef131bb747181e1bcdbbdcbfb07a174cad7e359f1913f"
   }
 }
