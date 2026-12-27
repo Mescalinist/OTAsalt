@@ -3,7 +3,12 @@
   "playlist": {
     "version": 1,
     "url": "https://raw.githubusercontent.com/Mescalinist/OTAsalt/main/cable.m3u",
-    "sha256": "807c3cd10bdad56507b0702d5d8d2f75cefa9c66908427c3a409bc1f1fdfa477"
+    "sha256": "d71e3940bc67c1ef0d044f774bb932dca652f311b73a785a759d819f8e57148f"
   },
-  "app": null
+  "app": {
+    "versionCode": 1,
+    "versionName": "1.0.0",
+    "url": "https://github.com/Mescalinist/OTAsalt/releases/download/v1.0.0/SeeSalt-1.0.0.apk",
+    "sha256": "a0c6d0c659fc083835c8f85762b08ae40e7cf813b4e39b7a7149aaf256cd0aad"
+  }
 }
